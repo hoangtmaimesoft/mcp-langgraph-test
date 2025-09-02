@@ -1,4 +1,8 @@
 from mcp.server.fastmcp import FastMCP
+import logging
+
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
 # Create a FastMCP server instance with the name "Math"
 mcp = FastMCP("Math")
@@ -42,4 +46,5 @@ def multiply(a: float, b: float) -> float:
 
 if __name__ == "__main__":
     # Run the MCP server using the stdio transport
+    logger.info("Starting MCP math server...")
     mcp.run(transport="stdio")

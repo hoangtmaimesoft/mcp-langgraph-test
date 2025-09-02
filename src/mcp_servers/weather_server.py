@@ -1,7 +1,7 @@
 from mcp.server.fastmcp import FastMCP
 
 # Create a FastMCP server instance with the name "Weather"
-mcp = FastMCP("Weather")
+mcp = FastMCP("Weather", port=8008)
 
 
 @mcp.tool()
